@@ -1,13 +1,5 @@
 [
   {
-    "fecha": "2026-11-30 21:00",
-    "local": "RCD Espanyol de Barcelona",
-    "visitante": "Getafe CF",
-    "localCrest": "https://crests.football-data.org/80.png",
-    "visitanteCrest": "https://crests.football-data.org/82.png",
-    "liga": "Primera Division"
-  },
-  {
     "fecha": "2026-12-02 19:00",
     "local": "Real Sociedad de Fútbol",
     "visitante": "Real Madrid CF",
@@ -157,6 +149,14 @@
     "visitante": "Valencia CF",
     "localCrest": "https://crests.football-data.org/78.png",
     "visitanteCrest": "https://crests.football-data.org/95.png",
+    "liga": "Primera Division"
+  },
+  {
+    "fecha": "2026-12-13 16:15",
+    "local": "RC Deportivo La Coruña",
+    "visitante": "Athletic Club",
+    "localCrest": "https://crests.football-data.org/560.png",
+    "visitanteCrest": "https://crests.football-data.org/77.png",
     "liga": "Primera Division"
   }
 ]
