@@ -1,13 +1,5 @@
 [
   {
-    "fecha": "2026-12-07 21:00",
-    "local": "Sevilla FC",
-    "visitante": "Málaga CF",
-    "localCrest": "https://crests.football-data.org/559.png",
-    "visitanteCrest": "https://crests.football-data.org/84.png",
-    "liga": "Primera Division"
-  },
-  {
     "fecha": "2026-12-09 20:00",
     "local": "Rayo Vallecano de Madrid",
     "visitante": "Athletic Club",
@@ -157,6 +149,14 @@
     "visitante": "Elche CF",
     "localCrest": "https://crests.football-data.org/263.png",
     "visitanteCrest": "https://crests.football-data.org/285.png",
+    "liga": "Primera Division"
+  },
+  {
+    "fecha": "2026-12-20 21:00",
+    "local": "RC Deportivo La Coruña",
+    "visitante": "Real Madrid CF",
+    "localCrest": "https://crests.football-data.org/560.png",
+    "visitanteCrest": "https://crests.football-data.org/86.png",
     "liga": "Primera Division"
   }
 ]
