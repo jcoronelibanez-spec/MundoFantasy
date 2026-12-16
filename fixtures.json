@@ -1,13 +1,5 @@
 [
   {
-    "fecha": "2026-12-14 21:00",
-    "local": "RCD Espanyol de Barcelona",
-    "visitante": "RC Celta de Vigo",
-    "localCrest": "https://crests.football-data.org/80.png",
-    "visitanteCrest": "https://crests.football-data.org/558.png",
-    "liga": "Primera Division"
-  },
-  {
     "fecha": "2026-12-19 14:00",
     "local": "Sevilla FC",
     "visitante": "Real Racing Club de Santander",
@@ -157,6 +149,14 @@
     "visitante": "RC Deportivo La Coruña",
     "localCrest": "https://crests.football-data.org/558.png",
     "visitanteCrest": "https://crests.football-data.org/560.png",
+    "liga": "Primera Division"
+  },
+  {
+    "fecha": "2027-01-04 21:00",
+    "local": "Real Betis Balompié",
+    "visitante": "Deportivo Alavés",
+    "localCrest": "https://crests.football-data.org/90.png",
+    "visitanteCrest": "https://crests.football-data.org/263.png",
     "liga": "Primera Division"
   }
 ]
