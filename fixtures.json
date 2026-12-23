@@ -104,14 +104,6 @@
     "liga": "Primera Division"
   },
   {
-    "fecha": "2027-01-09 18:30",
-    "local": "Valencia CF",
-    "visitante": "Málaga CF",
-    "localCrest": "https://crests.football-data.org/95.png",
-    "visitanteCrest": "https://crests.football-data.org/84.png",
-    "liga": "Primera Division"
-  },
-  {
     "fecha": "2027-01-09 21:00",
     "local": "Real Madrid CF",
     "visitante": "Levante UD",
@@ -133,6 +125,14 @@
     "visitante": "Real Betis Balompié",
     "localCrest": "https://crests.football-data.org/80.png",
     "visitanteCrest": "https://crests.football-data.org/90.png",
+    "liga": "Primera Division"
+  },
+  {
+    "fecha": "2027-01-10 16:15",
+    "local": "Valencia CF",
+    "visitante": "Málaga CF",
+    "localCrest": "https://crests.football-data.org/95.png",
+    "visitanteCrest": "https://crests.football-data.org/84.png",
     "liga": "Primera Division"
   },
   {
